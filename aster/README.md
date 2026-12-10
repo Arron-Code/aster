@@ -18,6 +18,15 @@ QR-Tischbestellung, Zahlungsabläufen und Restaurant-Backoffice.
 - Bestellungen werden persistent gespeichert
 - Als App auf Android und iOS installierbar (PWA) mit Offline-Hinweis
 
+## Mandantenfähigkeit
+
+Das Datenmodell für Mandanten und Vertriebseinheiten sowie die Auflösung von
+Pfaden der Form `/t/<mandant>/<vertriebseinheit>/...` sind vorbereitet.
+**Die bestehenden APIs und Daten sind noch nicht mandantenfähig.** Die
+Pfadauflösung ist noch nicht mit den Routen oder der Anmeldung verbunden und
+bietet für sich genommen keine Zugriffskontrolle. Die Anwendung darf daher
+noch nicht für mehrere Mandanten mit gemeinsamen Daten eingesetzt werden.
+
 ## Lokal starten
 
 1. PostgreSQL-Datenbank bereitstellen.
